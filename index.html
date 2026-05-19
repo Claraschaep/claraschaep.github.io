@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clara Schaep — Author</title>
+  <meta name="description" content="Clara Schaep is a Belgian author. Debut novel: The Last Table on Rue de Lanternes.">
+  <meta property="og:title" content="Clara Schaep — Author">
+  <meta property="og:description" content="The Last Table on Rue de Lanternes — a novel by Clara Schaep">
+  <meta property="og:image" content="https://www.claraschaep.com/images/Cover_Last_Table_KDP.jpg">
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <nav>
+    <span class="nav-name">Clara Schaep</span>
+    <ul class="nav-links">
+      <li><a href="#book">The Book</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="nav-toggle" aria-label="Menu">&#9776;</button>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-text">
+      <p class="eyebrow">Author</p>
+      <h1>Clara<br>Schaep</h1>
+      <p class="hero-subtitle">Stories steeped in place &amp; memory</p>
+      <p class="hero-bio">
+        Writing fiction that lingers — like the last cup of coffee in a café that is about to close.
+        Set in the rain-slicked streets and intimate corners of Europe, Clara's novels explore
+        connection, loss, and the quiet moments that define us.
+      </p>
+      <div class="hero-actions">
+        <a href="#book" class="btn-primary">Read the novel →</a>
+        <a href="#contact" class="btn-secondary">Get in touch</a>
+      </div>
+    </div>
+    <div class="hero-book">
+      <div class="book-shadow"></div>
+      <img src="images/Cover_Last_Table_KDP.jpg" alt="The Last Table on Rue de Lanternes — book cover" class="book-cover">
+    </div>
+  </section>
+
+  <div class="ornament">— ✦ —</div>
+
+  <!-- BOOK -->
+  <section class="book-section" id="book">
+    <div class="book-section-inner">
+      <img src="images/Cover_Last_Table_KDP.jpg" alt="The Last Table on Rue de Lanternes" class="book-thumb">
+      <div>
+        <p class="eyebrow light">Debut Novel</p>
+        <h2>The Last Table on<br>Rue de Lanternes</h2>
+        <p class="book-subtitle-italic">A Novel</p>
+        <p>
+          In the heart of a rain-swept Belgian city, Café Lanterne has been witness to a century of
+          whispered conversations, quiet heartbreaks, and unexpected encounters. When its new owner
+          discovers a weathered guest book hidden beneath the last table by the window, she begins to
+          piece together the lives of those who came before her.
+        </p>
+        <p>
+          A luminous novel about the stories we leave behind — and the strangers who carry them forward.
+        </p>
+        <a href="https://www.amazon.com" class="btn-gold" target="_blank" rel="noopener">Order on Amazon →</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="ornament">— ✦ —</div>
+
+  <!-- ABOUT -->
+  <section class="about-section" id="about">
+    <p class="eyebrow centered">About the author</p>
+    <h2>Clara Schaep</h2>
+    <p>
+      Clara Schaep is a Belgian author whose fiction is rooted in the textures of everyday European life —
+      the particular light of late afternoons, the way old cities hold their secrets, and the conversations
+      that happen over a shared table.
+    </p>
+    <p>
+      Her debut novel, <em>The Last Table on Rue de Lanternes</em>, was born from years of observing
+      the quiet theatre of café life in Brussels. She writes about ordinary people navigating
+      extraordinary interior worlds.
+    </p>
+    <p>
+      When not writing, Clara can be found lingering over a second coffee, watching the rain on
+      cobblestones, and taking notes she will later claim she never took.
+    </p>
+  </section>
+
+  <div class="ornament">— ✦ —</div>
+
+  <!-- CONTACT -->
+  <section class="contact-section" id="contact">
+    <p class="eyebrow centered">Get in touch</p>
+    <h2>Say Hello</h2>
+    <p>
+      For press enquiries, reader mail, book club invitations, or simply to share
+      your favourite café — Clara reads every message.
+    </p>
+    <a href="mailto:clara@claraschaep.com" class="contact-email">clara@claraschaep.com</a>
+  </section>
+
+  <footer>
+    <p>© 2025 Clara Schaep · All rights reserved · <a href="mailto:clara@claraschaep.com">clara@claraschaep.com</a></p>
+  </footer>
+
+  <script>
+    // Mobile nav toggle
+    const toggle = document.querySelector('.nav-toggle');
+    const navLinks = document.querySelector('.nav-links');
+    toggle.addEventListener('click', () => navLinks.classList.toggle('open'));
+    navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => navLinks.classList.remove('open')));
+  </script>
+
+</body>
+</html>
